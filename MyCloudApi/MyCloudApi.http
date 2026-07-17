@@ -1,0 +1,13 @@
+@MyCloudApi_HostAddress = http://localhost:5123
+
+GET {{MyCloudApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+
+### Test Weather Endpoint
+GET https://shiny-potato-9vvrwwgx7qp2xj5-5123.app.github.dev/weatherforecast
+
+### Test Login Controller Endpoint
+GET https://shiny-potato-9vvrwwgx7qp2xj5-5123.app.github.dev/api/v1/login
